@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  base: '/ceo_office/',
+  base: '/',
   plugins: [react(), tailwindcss()],
 })
+
